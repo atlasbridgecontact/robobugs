@@ -1,0 +1,6 @@
+{
+  "name": "RoboBug Explorer",
+  "description": "A sensory-friendly 2D mobile exploration game where kids explore colorful maps, dodge playful patrol bots, and collect educational robot bugs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
